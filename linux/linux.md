@@ -8,6 +8,8 @@
 - Брайан Уорд, «Внутреннее устройство Linux» — главы 1–3 прочитаны, глава 4 до 4.2.1, глава 9 (сеть) до 9.12. Дальше читаю не подряд, а главу под тему недели.
 - OverTheWire Bandit — уровни 0–10.
 - vimtutor — пройден.
+- MIT, The Missing Semester of Your CS Education — смотрю.
+- ИТМО, лекции Александра Маятина по администрированию Linux — смотрю.
 
 ## Изучено
 
@@ -42,15 +44,23 @@
 - Уорд, глава 9 до 9.12: слои сети, TCP и UDP, IP, маски и CIDR, маршруты и шлюз (`ip route`), `ping`, `traceroute`, `dig`, интерфейсы (`ip a`), netplan и NetworkManager, `/etc/hosts`, `/etc/resolv.conf`, `/etc/nsswitch.conf`. Вместо старых `ifconfig`/`route`/`netstat` — `ip` и `ss`.
 - Скрипты: `check_disk.sh` (разбор `df -P` через awk, `${var%%%}`, `while read` + `< <(...)`), `backup_dir.sh` (`tar -C`, `realpath`, имя архива с датой), `set -euo pipefail`.
 
+**Неделя 4**
+
+- systemd: юниты, `systemctl` (`status`, `start`, `stop`, `restart`, `enable`), `journalctl`.
+- `top` и load average: как быстро понять, чем занят сервер — процессор, память, OOM killer.
+- Сети: модель OSI и как она ложится на TCP/IP, сетевая база.
+- LVM — пока в общих чертах.
+- Скрипт `backup_rotate.sh`: архив с датой в имени и ротация — оставляет 5 последних (`ls -t backup_* | tail -n +$((KEEP + 1)) | xargs -r rm`), `tar -C`, `mkdir -p`.
+- Карточки в Anki — каждый день.
+
 ## Дальше
 
 Блок A по плану v3 (недели 3–6):
 
-- systemd: `systemctl`, `journalctl`, свой unit-файл.
 - Пользователи, группы, `sudo`; suid/sgid, sticky bit.
 - Диски: `df` против `du`, `df -i`, `lsof +L1`.
 - `apt`, `cron`, ssh-ключи, `~/.ssh/config`, `scp`, `rsync`.
-- Bash каждый день, awk и sed на логе nginx, ротация в `backup_dir.sh`.
+- Bash каждый день, awk и sed на логе nginx.
 - Bandit до 20, Git-минимум.
 
 Потом блок B — сети до конца (DNS, HTTP, TLS, файрвол).

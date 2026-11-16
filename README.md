@@ -1,6 +1,6 @@
 # devops-journey
 
-Учусь на DevOps с нуля. Начал 23.10.2026, занимаюсь 2–3 часа в день.
+Учусь на DevOps с нуля. Начал 23.10.2026, занимаюсь 3–5 часов в день.
 
 План такой: сначала первая работа в L1-поддержке хостинга или облака (цель — март–май 2027), потом сисадмин, потом DevOps, примерно через 2–3 года от старта. На стажировку в Яндекс больше не целюсь, поэтому алгоритмы и Go выкинул из ядра. Учу то, что реально спрашивают на L1–L2: Linux, сети, Bash, Nginx и разбор поломок.
 
@@ -22,8 +22,8 @@
 
 **Блок A (недели 3–6): Linux руками и Bash**
 
-- [x] Процессы и сигналы: ps, top, kill, nohup, jobs; SIGTERM против SIGKILL
-- [ ] systemd: systemctl, journalctl, свой unit-файл
+- [x] Процессы и сигналы: ps, top, kill, nohup, jobs; SIGTERM против SIGKILL; load average, память, OOM killer
+- [x] systemd: systemctl, journalctl, unit-файлы
 - [ ] Пользователи, группы, sudo; suid/sgid, sticky bit
 - [ ] Диски: df против du, df -i, lsblk, mount; lsof +L1
 - [ ] apt, cron, ssh: ключи, ~/.ssh/config, scp, rsync
@@ -31,12 +31,12 @@
 - [ ] Каждый скрипт проходит shellcheck, trap
 - [ ] awk и sed на настоящем логе nginx
 - [x] Скрипт проверки места на диске — [check_disk.sh](bash/check_disk.sh)
-- [ ] Скрипт бэкапа папки с ротацией (бэкап есть — [backup_dir.sh](bash/backup_dir.sh), ротации пока нет)
+- [x] Скрипт бэкапа папки с ротацией — [backup_rotate.sh](bash/backup_rotate.sh)
 - [ ] Скрипт разбора лога nginx
 - [ ] Bandit до 20
 - [ ] Git: commit, branch, merge, .gitignore
 
-**Блок B (недели 7–10): сети** — уже начал, Уорд гл. 9 до 9.12 — [шпаргалка](notes/NETWORK-cheatsheet.md)
+**Блок B (недели 7–10): сети** — уже начал: модель OSI, сетевая база, Уорд гл. 9 до 9.12 — [шпаргалка](notes/NETWORK-cheatsheet.md)
 
 **Блок C (недели 12–15): веб-стек на своём VPS** — nginx, домен, HTTPS, база, ломаю и чиню
 
@@ -65,4 +65,5 @@
 
 - Команды и код пишу сам, нейросеть только объясняет и проверяет.
 - Каждую тему сразу пробую в терминале.
-- Повторяю карточками в Obsidian (Spaced Repetition).
+- Каждый день повторяю карточки в Anki.
+- Параллельно смотрю MIT Missing Semester и лекции ИТМО по администрированию Linux (Александр Маятин).
