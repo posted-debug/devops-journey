@@ -24,7 +24,7 @@
 
 - [x] Процессы и сигналы: ps, top, kill, nohup, jobs; SIGTERM против SIGKILL; load average, память, OOM killer
 - [x] systemd: systemctl, journalctl, unit-файлы
-- [ ] Пользователи, группы, sudo; suid/sgid, sticky bit
+- [x] Пользователи, группы, sudo; suid/sgid, sticky bit — [шпаргалка](notes/USERS-cheatsheet.md)
 - [ ] Диски: df против du, df -i, lsblk, mount; lsof +L1
 - [ ] apt, cron, ssh: ключи, ~/.ssh/config, scp, rsync
 - [ ] Bash по 30 минут каждый день

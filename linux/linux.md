@@ -53,11 +53,18 @@
 - Скрипт `backup_rotate.sh`: архив с датой в имени и ротация — оставляет 5 последних (`ls -t backup_* | tail -n +$((KEEP + 1)) | xargs -r rm`), `tar -C`, `mkdir -p`.
 - Карточки в Anki — каждый день.
 
+**Неделя 5**
+
+- Пользователи и группы: `/etc/passwd`, `/etc/shadow`, `/etc/group`; UID 0 и системные пользователи; основная и дополнительные группы; `id`, `groups`, `getent`.
+- Управление: `useradd -m -s`, `passwd`, `usermod -aG` (и почему без `-a` можно вылететь из sudo), `gpasswd -d`, `groupadd`, `userdel -r`; `chown user:group`, `chgrp`.
+- sudo: группа `sudo`/`wheel`, `sudo -l`, `sudo -i` против `su -`, правка через `visudo`, свои правила в `/etc/sudoers.d/`, ограничение по командам и `NOPASSWD`.
+- Особые биты: suid (`/usr/bin/passwd`), sgid на каталоге для общей папки команды, sticky bit на `/tmp`; `chmod 4755/2775/1777`, `s`/`S`/`t`/`T` в `ls -l`; поиск suid-файлов через `find -perm -4000`.
+- [Шпаргалка и карточки](../notes/USERS-cheatsheet.md).
+
 ## Дальше
 
 Блок A по плану v3 (недели 3–6):
 
-- Пользователи, группы, `sudo`; suid/sgid, sticky bit.
 - Диски: `df` против `du`, `df -i`, `lsof +L1`.
 - `apt`, `cron`, ssh-ключи, `~/.ssh/config`, `scp`, `rsync`.
 - Bash каждый день, awk и sed на логе nginx.
@@ -71,6 +78,7 @@
 - [Задачи на понимание: права, потоки, find, grep, awk, sed](../notes/LINUX-practice.md)
 - [Уорд, главы 1–4](../notes/WARD-cards.md)
 - [Сеть: Уорд, глава 9](../notes/NETWORK-cheatsheet.md)
+- [Пользователи, группы, sudo, suid/sgid/sticky](../notes/USERS-cheatsheet.md)
 
 ## Практика
 
