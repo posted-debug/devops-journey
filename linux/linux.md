@@ -61,13 +61,22 @@
 - Особые биты: suid (`/usr/bin/passwd`), sgid на каталоге для общей папки команды, sticky bit на `/tmp`; `chmod 4755/2775/1777`, `s`/`S`/`t`/`T` в `ls -l`; поиск suid-файлов через `find -perm -4000`.
 - [Шпаргалка и карточки](../notes/USERS-cheatsheet.md).
 
+**Неделя 6**
+
+- Файловые системы: суперблок, группы блоков, битмапы, таблица inode; имя файла живёт в каталоге, а не в inode; почему кончаются inode при свободном месте.
+- ext2 → ext3 → ext4: журнал и его режимы (`journal`, `ordered`, `writeback`), экстенты, отложенное выделение, лимиты; чем отличаются XFS, Btrfs, tmpfs, vfat.
+- Команды: `lsblk -f`, `df -hT`, `df -i`, `blkid`, `mkfs.ext4`, `tune2fs -l`, `dumpe2fs -h`, `e2fsck`; `/etc/fstab` через UUID, поле pass, `nofail`, проверка `mount -a`.
+- Сети: модель OSI и стек TCP/IP, инкапсуляция, TCP против UDP, основные порты, диагностика по уровням снизу вверх.
+- awk и sed на настоящих логах.
+- Шпаргалки и карточки: [файловые системы](../notes/FS-cheatsheet.md), [OSI и TCP/IP](../notes/OSI-TCPIP.md).
+
 ## Дальше
 
 Блок A по плану v3 (недели 3–6):
 
 - Диски: `df` против `du`, `df -i`, `lsof +L1`.
 - `apt`, `cron`, ssh-ключи, `~/.ssh/config`, `scp`, `rsync`.
-- Bash каждый день, awk и sed на логе nginx.
+- Bash каждый день, скрипт разбора лога nginx.
 - Bandit до 20, Git-минимум.
 
 Потом блок B — сети до конца (DNS, HTTP, TLS, файрвол).
@@ -79,6 +88,8 @@
 - [Уорд, главы 1–4](../notes/WARD-cards.md)
 - [Сеть: Уорд, глава 9](../notes/NETWORK-cheatsheet.md)
 - [Пользователи, группы, sudo, suid/sgid/sticky](../notes/USERS-cheatsheet.md)
+- [Файловые системы: ext2/3/4, fstab](../notes/FS-cheatsheet.md)
+- [OSI и TCP/IP](../notes/OSI-TCPIP.md)
 
 ## Практика
 

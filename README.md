@@ -25,18 +25,18 @@
 - [x] Процессы и сигналы: ps, top, kill, nohup, jobs; SIGTERM против SIGKILL; load average, память, OOM killer
 - [x] systemd: systemctl, journalctl, unit-файлы
 - [x] Пользователи, группы, sudo; suid/sgid, sticky bit — [шпаргалка](notes/USERS-cheatsheet.md)
-- [ ] Диски: df против du, df -i, lsblk, mount; lsof +L1
+- [ ] Диски: df против du, df -i, lsblk, mount; lsof +L1 — файловые системы разобрал: [шпаргалка](notes/FS-cheatsheet.md)
 - [ ] apt, cron, ssh: ключи, ~/.ssh/config, scp, rsync
 - [ ] Bash по 30 минут каждый день
 - [ ] Каждый скрипт проходит shellcheck, trap
-- [ ] awk и sed на настоящем логе nginx
+- [x] awk и sed на настоящих логах
 - [x] Скрипт проверки места на диске — [check_disk.sh](bash/check_disk.sh)
 - [x] Скрипт бэкапа папки с ротацией — [backup_rotate.sh](bash/backup_rotate.sh)
 - [ ] Скрипт разбора лога nginx
 - [ ] Bandit до 20
 - [ ] Git: commit, branch, merge, .gitignore
 
-**Блок B (недели 7–10): сети** — уже начал: модель OSI, сетевая база, Уорд гл. 9 до 9.12 — [шпаргалка](notes/NETWORK-cheatsheet.md)
+**Блок B (недели 7–10): сети** — уже начал: модель OSI и стек TCP/IP — [шпаргалка](notes/OSI-TCPIP.md), Уорд гл. 9 до 9.12 — [шпаргалка](notes/NETWORK-cheatsheet.md)
 
 **Блок C (недели 12–15): веб-стек на своём VPS** — nginx, домен, HTTPS, база, ломаю и чиню
 
